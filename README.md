@@ -1,11 +1,11 @@
 
 ---
 
-# 🚀 2. Issue Tracking System (Full Stack)
+#  Issue Tracking System (Full Stack)
 
-👉 This is your **main project (very important)**
 
-```md
+
+
 # 🚀 Issue Tracking System (Full Stack)
 
 A full-stack web application to manage and track issues across users. It allows users to create, assign, and monitor issues with status and priority.
